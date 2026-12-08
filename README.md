@@ -1,163 +1,207 @@
-<h1 align="center">👋 Halo, Saya Bayu Abu Yazid!</h1>
+<div align="center">
 
-<h3 align="center">
-  💻 Aspiring Software Developer | 🌐 Web Development | ⚙️ IoT & Automation
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0718,50:5427a8,100:9b5de5&height=200&section=header&text=BAYU%20ABU%20YAZID&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=58&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B388FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile;Learning+%7C+Building+%7C+Exploring;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Bayuabuyazid&color=9b5de5&style=for-the-badge&label=PROFILE+VIEWS)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Bayu Abu Yazid**, a student at **SMK Negeri 1 Probolinggo**, majoring in Software Engineering (Rekayasa Perangkat Lunak).
+
+I'm someone who is passionate about technology, programming, and software development. I enjoy exploring how things work behind the scenes, building applications, experimenting with new technologies, and turning ideas into real projects.
+
+Currently, I'm focusing on improving my programming skills and exploring different areas of technology.
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Bayu Abu Yazid"
+        self.school = "SMK Negeri 1 Probolinggo"
+        self.class_name = "XI RPL 2"
+        self.interests = [
+            "Web Development",
+            "Software Engineering",
+            "Internet of Things",
+            "Cybersecurity",
+            "Networking"
+        ]
+        self.mindset = "Never Stop Learning"
+
+    def introduce(self):
+        return "Learning today, building tomorrow!"
+
+me = Developer()
+```
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+### 💻 Programming Languages
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=B388FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Always+Learning+Something+New;Building+Ideas+Into+Reality;Never+Stop+Learning+%26+Growing" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,php&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+</p>
+
+### ⚙️ Tools & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,windows,mysql,flutter,dart&theme=dark" />
 </p>
 
 ---
 
-## 🎓 Tentang Saya
+## 🚀 My Projects
 
-Saya adalah siswa **SMK Negeri 1 Probolinggo**, kelas **XI RPL 2 (Rekayasa Perangkat Lunak)** yang memiliki ketertarikan besar terhadap dunia teknologi dan pengembangan perangkat lunak.
+I believe the best way to learn programming is by building real projects.
 
-Saya tertarik mempelajari bagaimana teknologi bekerja, bagaimana sebuah sistem dibangun, serta bagaimana kode dapat diubah menjadi aplikasi dan solusi yang bermanfaat.
+Here are some projects I have been working on:
 
-Bagi saya, programming bukan hanya tentang menulis kode, tetapi juga tentang memahami masalah, berpikir logis, mencari solusi, dan terus mengembangkan kemampuan.
-
-Saat ini saya sedang memperdalam beberapa bidang teknologi, di antaranya:
-
-- 🌐 Web Development
-- 💻 Software Development
-- ⚙️ Internet of Things (IoT) & Automation
-- 🔐 Cybersecurity
-- 🌍 Computer Networking
-
-Saya percaya bahwa kemampuan tidak terbentuk dalam satu malam. Dibutuhkan konsistensi, rasa ingin tahu, keberanian mencoba, dan kemauan untuk terus belajar.
-
----
-
-## 🛠️ Bahasa Pemrograman
-
-Bahasa pemrograman yang telah saya pelajari dan gunakan dalam berbagai eksperimen maupun proyek:
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,php" />
-</p>
-
-| Bahasa | Penggunaan |
-|---|---|
-| HTML | Membangun struktur halaman website |
-| CSS | Mengatur tampilan dan desain website |
-| JavaScript | Membuat website lebih interaktif |
-| Python | Belajar logika pemrograman dan membuat program |
-| PHP | Mengembangkan aplikasi web sisi server |
-
----
-
-## ⚙️ Tools & Technologies
-
-Beberapa tools dan teknologi yang pernah saya gunakan dalam proses belajar dan pengembangan proyek:
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,windows,mysql,flutter,dart" />
-</p>
-
----
-
-## 🚀 Projects & Development
-
-Saya senang belajar dengan cara membangun proyek secara langsung. Berikut beberapa proyek yang sedang dan pernah saya kembangkan:
+<table>
+<tr>
+<td width="50%">
 
 ### 🌱 SMEXA Smart
-Platform berbasis Internet of Things (IoT) untuk monitoring dan pengendalian sistem hidroponik.
 
-Teknologi:
+An IoT-based platform for monitoring and controlling a hydroponic system.
+
+**Technologies:**
 - ESP32
-- PHP
-- MySQL
+- PHP & MySQL
 - MQTT
-- HTML, CSS, JavaScript
+- HTML, CSS & JavaScript
+
+</td>
+<td width="50%">
 
 ### 🛒 Smexa Market
-Aplikasi toko online berbasis web dengan fitur pengelolaan produk, pemesanan, dan simulasi pembayaran.
 
-Teknologi:
-- PHP
-- MySQL
-- HTML
-- CSS
+A web-based online store with product management, ordering, and payment simulation.
+
+**Technologies:**
+- PHP & MySQL
+- HTML & CSS
 - JavaScript
-- Flutter (Android WebView)
+- Flutter
+
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 🌐 Personal Portfolio
-Website pribadi untuk memperkenalkan diri, menampilkan kemampuan, dan mendokumentasikan proyek yang telah dikembangkan.
 
-Teknologi:
+A personal website to showcase my identity, skills, and development projects.
+
+**Technologies:**
 - HTML
 - CSS
 - JavaScript
+
+</td>
+<td width="50%">
+
+### 🔐 Cybersecurity Learning
+
+Exploring basic cybersecurity concepts, networking, and security testing in a learning environment.
+
+**Focus:**
+- Linux
+- Networking
+- Python
+- Web Security
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧠 Prinsip & Cara Saya Belajar
+## 🧠 My Development Principles
 
-Saya memiliki beberapa prinsip yang ingin saya terapkan dalam perjalanan menjadi seorang developer:
+> Good developers don't just write code. They understand problems and build solutions.
 
-- 💡 Memahami masalah sebelum mulai menulis kode.
-- 🔍 Tidak hanya menggunakan teknologi, tetapi juga memahami cara kerjanya.
-- 🛠️ Belajar melalui praktik, eksperimen, dan membangun proyek.
-- 📚 Tidak takut mempelajari hal baru meskipun terasa sulit.
-- 🔄 Menganggap kesalahan dan error sebagai bagian dari proses belajar.
-- 🎯 Mengutamakan solusi yang bermanfaat daripada sekadar membuat sesuatu terlihat menarik.
+- 💡 Understand the problem before writing code.
+- 🔍 Learn how technology works, not just how to use it.
+- 🛠️ Build real projects through practice.
+- 🧩 Break complex problems into smaller solutions.
+- 🔄 Treat errors as opportunities to learn.
+- 📚 Stay curious and keep exploring.
 
 ---
 
 ## 🎯 My Motivation
 
-> "Saya mungkin belum menjadi programmer yang hebat hari ini, tetapi saya percaya bahwa setiap baris kode yang saya tulis adalah bagian dari proses untuk menjadi lebih baik."
+I know that I still have a lot to learn.
 
-Saya ingin terus berkembang di bidang teknologi, memperluas pengetahuan, dan meningkatkan kemampuan dalam membangun perangkat lunak.
+There are many programming concepts I haven't mastered, technologies I haven't explored, and challenges I haven't faced.
 
-Saya menyadari bahwa masih banyak hal yang belum saya pahami. Namun, justru itulah alasan saya ingin terus belajar.
+But I believe that becoming a good developer isn't about knowing everything from the beginning.
 
-Saya tidak ingin hanya menjadi seseorang yang bisa menggunakan teknologi, tetapi juga ingin memahami bagaimana teknologi diciptakan dan bagaimana teknologi dapat membantu menyelesaikan permasalahan di kehidupan nyata.
+It's about having the courage to start, the patience to understand, and the consistency to keep improving.
 
-Bagi saya:
+I don't just want to learn how to write code.
 
-- Tidak masalah memulai dari dasar.
-- Tidak masalah melakukan kesalahan.
-- Tidak masalah jika membutuhkan waktu lebih lama untuk memahami sesuatu.
-- Yang terpenting adalah tidak berhenti mencoba dan terus berkembang.
+**I want to understand how technology works, create useful applications, solve real-world problems, and build something meaningful through programming.**
 
-**My journey is still beginning. I will keep learning, building, exploring, and improving.** 🚀
+My journey is still in progress.
 
----
+Every error teaches me something.  
+Every project gives me experience.  
+Every new challenge makes me grow.
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Bayuabuyazid&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bayuabuyazid&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bayuabuyazid&theme=tokyonight&hide_border=true" />
-</p>
+**I'm not competing to be the best today. I'm working to become better than yesterday.**
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Analytics
 
-<p align="left">
-  <a href="https://github.com/Bayuabuyazid">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Bayuabuyazid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B388FF&icon_color=9B5DE5&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bayuabuyazid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=B388FF&text_color=FFFFFF" />
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Bayuabuyazid&theme=tokyonight&hide_border=true&background=0D1117&ring=B388FF&fire=9B5DE5&currStreakLabel=B388FF" />
+
+</div>
 
 ---
 
-<h3 align="center">
-  🚀 Keep Learning, Keep Building, Keep Growing!
-</h3>
+## 🌐 Let's Connect
 
-<p align="center">
-  <i>"The best way to predict the future is to create it."</i>
-</p>
+<div align="center">
 
-<p align="center">
-  ⭐ Thank you for visiting my GitHub profile!
-</p>
+<a href="https://github.com/Bayuabuyazid">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br><br>
+
+**Thanks for visiting my profile!**
+
+Feel free to explore my repositories and follow my journey.
+
+### 🚀 KEEP LEARNING. KEEP BUILDING. KEEP GROWING.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b5de5,50:5427a8,100:0f0718&height=120&section=footer" width="100%"/>
+
+</div>
