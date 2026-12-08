@@ -1,16 +1,19 @@
-## Hi there 👋
+👋 Halo, saya Bayu
 
-<!--
-**Bayuabuyazid/Bayuabuyazid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer
+🎓 Siswa Rekayasa Perangkat Lunak
 
-Here are some ideas to get you started:
+Tentang Saya
+- Belajar Web Development
+- Belajar Python dan JavaScript
+- Mengembangkan proyek IoT
+- Tertarik Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Teknologi & Tools
+- Python
+- PHP
+- JavaScript
+- Dart
+- HTML
+- CSS
+- Flutter
