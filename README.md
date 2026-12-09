@@ -1,77 +1,86 @@
-\<div align="center">
+# 👋 Halo, Saya Bayu Abu Yazid!
 
-# 👋 Halo, Saya Bayu Abu Yazid
+### 💻 Software Developer | 🎓 Rekayasa Perangkat Lunak | ⚙️ IoT & Automation
 
-### 💻 Pengembang Perangkat Lunak | Web Development
+Saya adalah siswa Rekayasa Perangkat Lunak (RPL) yang memiliki ketertarikan dalam dunia teknologi, khususnya pengembangan perangkat lunak, web development, Internet of Things (IoT), dan cybersecurity.
 
-**Siswa SMK Negeri 1 Probolinggo — XI RPL 2**
+Saya senang mempelajari bagaimana sebuah teknologi bekerja, membangun aplikasi, mengeksplorasi hal-hal baru, serta mengubah ide menjadi solusi digital yang bermanfaat.
 
-\<img src="[https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML-E34F26?style=flat-square\&logo=html5\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS-1572B6?style=flat-square\&logo=css3\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)"/>
-
-\</div>
+Saat ini saya terus mengembangkan kemampuan programming melalui berbagai proyek dan eksperimen teknologi.
 
 ---
 
-## 👨‍💻 Tentang Saya
+## 🧠 Tentang Saya
 
-Saya adalah siswa Rekayasa Perangkat Lunak yang memiliki ketertarikan besar terhadap dunia teknologi dan pemrograman.
-
-Saya senang mempelajari hal baru, membangun aplikasi, memahami cara kerja sebuah sistem, serta mengembangkan ide menjadi proyek nyata.
-
-Bidang yang saya minati:
-
-- 🌐 Pengembangan Website
-- 💻 Pengembangan Perangkat Lunak
-- ⚙️ Internet of Things (IoT)
-- 🐧 Linux dan Jaringan Komputer
-
-## 🛠️ Teknologi & Tools
-
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,js,python,php,vscode,git,github,linux,mysql,flutter,dart](https://skillicons.dev/icons?i=html,css,js,python,php,vscode,git,github,linux,mysql,flutter,dart)"/> \</p>
-
-## 🚀 Proyek Saya
-
-**🌱 SMEXA Smart**
-Sistem monitoring dan kontrol hidroponik berbasis IoT menggunakan ESP32, MQTT, PHP, dan MySQL.
-
-**🛒 Smexa Market**
-Aplikasi toko online berbasis website dengan fitur pengelolaan produk, pemesanan, dan simulasi pembayaran.
-
-**🌐 Personal Portfolio**
-Website pribadi untuk memperkenalkan diri, menampilkan kemampuan, dan dokumentasi proyek.
-
-## 📚 Sedang Saya Pelajari
-
-- Logika dan algoritma pemrograman.
-- Pengembangan frontend dan backend.
-- Penggunaan Linux dan terminal.
-- Dasar jaringan komputer.
-- Pengembangan sistem IoT.
-
-## 📊 Statistik GitHub
-
-\<div align="center">
-
-\<img height="160" src="[https://github-readme-stats.vercel.app/api?username=Bayuabuyazid&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Bayuabuyazid\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
-
-\<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bayuabuyazid&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Bayuabuyazid\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
-
-## 🎯 Motivasi
-
-Saya percaya bahwa menjadi seorang programmer bukan tentang mengetahui segalanya, tetapi tentang kemauan untuk terus belajar dan berkembang.
-
-Saya ingin memahami bagaimana teknologi bekerja, menciptakan aplikasi yang bermanfaat, dan mengembangkan kemampuan melalui setiap proyek yang saya kerjakan.
-
-**Saya mungkin belum menjadi programmer yang hebat hari ini, tetapi saya akan terus berusaha menjadi lebih baik dari hari kemarin.**
+- 🎓 Siswa Rekayasa Perangkat Lunak (RPL).
+- 💻 Tertarik pada Software Development dan Web Development.
+- 🌐 Mempelajari pengembangan website menggunakan HTML, CSS, JavaScript, dan PHP.
+- 🐍 Menggunakan Python untuk belajar pemrograman dan mengembangkan program.
+- ⚙️ Tertarik dengan teknologi IoT dan sistem otomasi.
+- 🔐 Memiliki ketertarikan pada Cybersecurity dan Networking.
+- 🚀 Senang membangun proyek, bereksperimen, dan mempelajari teknologi baru.
 
 ---
 
-\<div align="center">
+## 🛠️ Bahasa Pemrograman
 
-### 💜 Terus Belajar • Terus Berkarya • Terus Berkembang
+Bahasa pemrograman dan teknologi yang sedang saya gunakan:
 
-*"Setiap baris kode adalah langkah kecil menuju sesuatu yang besar."*
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,php" />
+</p>
 
-\</div>
+---
+
+## ⚙️ Teknologi & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,linux,windows,mysql,flutter,dart" />
+</p>
+
+---
+
+## 🚀 Proyek yang Sedang Dikembangkan
+
+| Project | Deskripsi |
+|---|---|
+| 🌱 SMEXA Smart | Platform IoT untuk monitoring dan kontrol sistem hidroponik. |
+| 🛒 Smexa Market | Aplikasi toko online berbasis web dengan sistem pemesanan dan pembayaran. |
+| 🌐 Personal Portfolio | Website portofolio untuk menampilkan profil dan proyek pengembangan saya. |
+
+---
+
+## 🧩 Prinsip Pengembangan
+
+- 💡 Pahami masalah sebelum menulis kode.
+- 🛠️ Bangun solusi, bukan sekadar fitur.
+- 📚 Terus belajar dan jangan takut mencoba hal baru.
+- 🔄 Tingkatkan kualitas kode melalui proses dan evaluasi.
+- 🎯 Jangan hanya menggunakan teknologi, pahami cara kerjanya.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Bayuabuyazid&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bayuabuyazid&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Bayuabuyazid">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <i>"Great things are built one line of code at a time."</i>
+  <br>
+  ⭐ Terus belajar, terus berkembang, dan terus berkarya!
+</p>
